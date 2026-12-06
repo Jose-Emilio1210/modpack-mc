@@ -1,0 +1,13 @@
+name = "Tamacraft – Rare Pets"
+filename = "tamacraft-1.3.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "15acf41b288801a58c5b03e66b5605d22d67cac5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10030794
+project-id = 1758309

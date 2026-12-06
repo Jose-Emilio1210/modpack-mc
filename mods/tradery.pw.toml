@@ -1,0 +1,13 @@
+name = "Tradery"
+filename = "tradery-fabric-26.3-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc2e0b92161f00c2bedc851c3c4ecb22e13ce7f7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9580784
+project-id = 1729881

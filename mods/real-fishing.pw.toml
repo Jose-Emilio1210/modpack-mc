@@ -1,0 +1,13 @@
+name = "Real Fishing"
+filename = "real_fishing-1.1.0-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83878021e2cc5a01a96e96d69b30b93c16a36291"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9760708
+project-id = 1796422

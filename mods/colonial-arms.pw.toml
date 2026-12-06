@@ -1,0 +1,13 @@
+name = "Colonial Arms [Fabric]"
+filename = "colonial-arms-3.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c17796b0f5e92cd269a2d77d962646aefd6044c9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9641861
+project-id = 1686397

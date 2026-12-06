@@ -1,0 +1,13 @@
+name = "Mo’Bosses for Fabric & NeoForge"
+filename = "mobosses-fabric-2.24.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "523d79005157b1aa551dd500de86e768ad509d0a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9647021
+project-id = 1766190

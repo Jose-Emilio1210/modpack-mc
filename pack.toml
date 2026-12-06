@@ -1,11 +1,11 @@
 name = "Alelito zona Minecraft 777 pro God"
-version = "1.0.2"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c8572234a47bc8a35462ccaf6f9440b9f7d862ee3b6324a10f71424e10b407ac"
+hash = "f2fa0b3ac9509edd5f2d6d2b8bb521baae69c65b4901835d3b4900e094ca1a47"
 
 [versions]
 fabric = "0.20.1"

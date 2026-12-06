@@ -1,0 +1,13 @@
+name = "LiningLibrary"
+filename = "lininglibrary-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2d44602fa0e1648233f91b2d1f2df9c761c6c896"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9690615
+project-id = 1815297

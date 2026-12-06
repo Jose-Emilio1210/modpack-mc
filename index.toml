@@ -11,6 +11,11 @@ hash = "4d28337fe62c2e1087022fcdfe87cf2aa45cbaf2153d979749a78e987bbb26fd"
 metafile = true
 
 [[files]]
+file = "mods/backpackery.pw.toml"
+hash = "0a4fb79a3295973445e12a9715a4d128dbcc2566d8cc50e8fd01242eea84e448"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "46be4d885638873ee0ffe3aba8f661fababa4a0ee1ce0ac56d896ecac31c5338"
 metafile = true
@@ -21,8 +26,18 @@ hash = "2d7010a930dfc1963611d271fecd79efb2171074ed3af75ad6c4d84225a1241f"
 metafile = true
 
 [[files]]
+file = "mods/cinematic-interactions.pw.toml"
+hash = "94529c105f0a6f2e99925234682203e060d9d3ddb43f4cca75c9b5cdfb552ca0"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
+metafile = true
+
+[[files]]
+file = "mods/colonial-arms.pw.toml"
+hash = "725bafed0dbdfd9ddc3871cc422415cc1656392acbb468ba1ed4d22bee8ee3df"
 metafile = true
 
 [[files]]
@@ -77,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "0998360028188555a03d8240f9336facc3ce0e980b2b2c3bf3f9d4ca82eff583"
+hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
 metafile = true
 
 [[files]]
@@ -88,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/landmines.pw.toml"
 hash = "2d27235b66ac51603c23bcc0b38edab1c465250276f29b5d89280b474c54d4b9"
+metafile = true
+
+[[files]]
+file = "mods/lininglibrary.pw.toml"
+hash = "c0d56fd88740f208d2c80ee136fbd27596d7241b56f611ac2c8c038c92ec7790"
 metafile = true
 
 [[files]]
@@ -107,12 +127,17 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "98d629a22aad967bc1ef3d01ee21e4a457cf9dcf6a80730b42c3d1dcd53a8010"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
 metafile = true
 
 [[files]]
 file = "mods/mob-lassos.pw.toml"
 hash = "08c2f592f3d8029373e9248df1ba929e684e126b1bc1c837bbfe61424ae85ba3"
+metafile = true
+
+[[files]]
+file = "mods/mobosses-for-fabric-neoforge.pw.toml"
+hash = "29f16e3165ff5f1fa998fd5c0058af97901486daad125017a138cb2949569bf5"
 metafile = true
 
 [[files]]
@@ -123,6 +148,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+metafile = true
+
+[[files]]
+file = "mods/mythic-toolkit.pw.toml"
+hash = "b36a171691f91d421fecf4d014072ed474b2a208f3296aa395611d2216f78004"
 metafile = true
 
 [[files]]
@@ -166,6 +196,11 @@ hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
 metafile = true
 
 [[files]]
+file = "mods/real-fishing.pw.toml"
+hash = "4596344d4b1ab34c5491548a99815c54ab847486e82352192bc191b65a212d7d"
+metafile = true
+
+[[files]]
 file = "mods/shogi.pw.toml"
 hash = "7dce4255d013864163503866db2a902f7071d64ef184c3d40189c1ac9641a7f2"
 metafile = true
@@ -202,12 +237,22 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "75ad2ba74354543d60233a4814d1d9f65e3b1847b1e555626d586fcc0441e2da"
+hash = "8130b8525374caa6390ace359c870092d1e770c679af56493d41a149847da478"
+metafile = true
+
+[[files]]
+file = "mods/tamacraft.pw.toml"
+hash = "9954abbbc5d196f736efed246fab1f5d1d69a0ce42c4f241be35c3d8c4d31cb5"
 metafile = true
 
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "595beba38aa39d2a82da2d050514eab8c88f923175a2ddb70d5a69a65436451d"
+metafile = true
+
+[[files]]
+file = "mods/tradery.pw.toml"
+hash = "1a3133b95f8480f5c20f96ff4f81027b3bc0ac4fb06a3fa3870d5001672cc3f1"
 metafile = true
 
 [[files]]
@@ -218,6 +263,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1a813e9f8e1e05b2aacaf14d4046f5ba645cf5457c3d881d794b6e443b3f327c"
+metafile = true
+
+[[files]]
+file = "mods/world-bosses.pw.toml"
+hash = "7c118b0567875315231c58e52bf63bd26c1ff561dadd6764c9dbe0b825b168a3"
 metafile = true
 
 [[files]]
