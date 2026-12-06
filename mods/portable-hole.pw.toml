@@ -1,0 +1,13 @@
+name = "Portable Hole"
+filename = "portablehole-v26.3.1-mc26.3.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jckrUoUe/versions/BKm0HlsF/portablehole-v26.3.1-mc26.3.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "e8ef28f50f84843c55d6ba43cd8b6f22976f118cea80ba016746d0c28e2368f3a2a5361901d54a0355811f7d61cab689383e8318a7a9618fc7aac0650cf4c6ba"
+
+[update]
+[update.modrinth]
+mod-id = "jckrUoUe"
+version = "BKm0HlsF"

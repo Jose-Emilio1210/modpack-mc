@@ -1,0 +1,13 @@
+name = "Landmines"
+filename = "landmines-1.0.7-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/umx3sWHn/versions/bmVce8Bz/landmines-1.0.7-fabric-mc26.3.jar"
+hash-format = "sha512"
+hash = "ceea948c1a88444eca2babe876abf10db77fbf7c0876743844d2e5f9f1672117d56650de96aad8640b02bedb49d70c9fca176befd1a825ec98868efde6ff441a"
+
+[update]
+[update.modrinth]
+mod-id = "umx3sWHn"
+version = "bmVce8Bz"

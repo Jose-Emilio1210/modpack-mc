@@ -1,0 +1,13 @@
+name = "MDM (formerly Modern Decorations Mod)"
+filename = "mdm-3.1-fabric-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TmUXSYKk/versions/8ZZFX1tR/mdm-3.1-fabric-26.3.jar"
+hash-format = "sha512"
+hash = "7a31db95677ed74e5398e37018ee135705cf2976f127a7f69f76c66deb33c72b6cbdb0734de04beb0c022be78827ada868ec7abd3d9e3562ef26b8a80aa6b699"
+
+[update]
+[update.modrinth]
+mod-id = "TmUXSYKk"
+version = "8ZZFX1tR"

@@ -1,0 +1,13 @@
+name = "Sorted - Inventory & Chest Sorting, Quick Stack"
+filename = "sorted-fabric-0.1.49+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vtsGVHan/versions/RwkC8PV4/sorted-fabric-0.1.49%2B26.3.jar"
+hash-format = "sha512"
+hash = "d1e3cb271e24e756190983ac3556a7c551b803f513fcf56d11c267fac85f301988cbe918b100e5ad6b1c1c502c8b507783aa072a5b77d5fd38ca05e4027f2426"
+
+[update]
+[update.modrinth]
+mod-id = "vtsGVHan"
+version = "RwkC8PV4"
